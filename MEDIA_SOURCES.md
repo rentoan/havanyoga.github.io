@@ -26,3 +26,10 @@ Keep this log with downloaded media so licenses and attribution can be checked l
 - License: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
 - Downloaded: 2026-11-29
 - Use: `journal/can-yoga-help-reduce-stress-what-does-the-evidence-say.html`
+
+## `assets/journal/what-should-you-know-before-trying-yoga-at-home.png`
+
+- Source: https://commons.wikimedia.org/wiki/File:Yoga_pose_image.png
+- License: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+- Downloaded: 2026-11-29
+- Use: `journal/what-should-you-know-before-trying-yoga-at-home.html`
