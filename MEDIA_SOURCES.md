@@ -33,3 +33,10 @@ Keep this log with downloaded media so licenses and attribution can be checked l
 - License: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
 - Downloaded: 2026-11-29
 - Use: `journal/what-should-you-know-before-trying-yoga-at-home.html`
+
+## `assets/journal/can-yoga-improve-sleep-quality.jpg`
+
+- Source: https://commons.wikimedia.org/wiki/File:Beach_asana_class,_Plage_Pereire,_Arcachon,_2015.jpg
+- License: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+- Downloaded: 2026-11-29
+- Use: `journal/can-yoga-improve-sleep-quality.html`
