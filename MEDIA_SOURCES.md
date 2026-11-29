@@ -19,3 +19,10 @@ Keep this log with downloaded media so licenses and attribution can be checked l
 - Creator: MSU HealthCare PT & OT
 - Source: https://www.youtube.com/watch?v=LxnRsWnOfuY
 - Use: official YouTube privacy-enhanced embed, loaded only after a reader action; not downloaded or re-uploaded
+
+## `assets/journal/can-yoga-help-reduce-stress-what-does-the-evidence-say.jpg`
+
+- Source: https://commons.wikimedia.org/wiki/File:Beach_asana_class,_Plage_Pereire,_Arcachon,_2015.jpg
+- License: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+- Downloaded: 2026-11-29
+- Use: `journal/can-yoga-help-reduce-stress-what-does-the-evidence-say.html`
