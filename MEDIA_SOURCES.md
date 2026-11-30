@@ -29,16 +29,16 @@ Keep this log with downloaded media so licenses and attribution can be checked l
 
 ## `assets/journal/what-should-you-know-before-trying-yoga-at-home.png`
 
-- Source: https://commons.wikimedia.org/wiki/File:Yoga_pose_image.png
+- Source: https://commons.wikimedia.org/wiki/File:Yoga_Room_-_03_RAW-Export_%28Sergej_Majboroda_via_Poly_Haven%29.png
 - License: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
-- Downloaded: 2026-11-29
+- Downloaded: 2026-11-30
 - Use: `journal/what-should-you-know-before-trying-yoga-at-home.html`
 
 ## `assets/journal/can-yoga-improve-sleep-quality.jpg`
 
-- Source: https://commons.wikimedia.org/wiki/File:Beach_asana_class,_Plage_Pereire,_Arcachon,_2015.jpg
+- Source: https://commons.wikimedia.org/wiki/File:Yoga-2176668_1920.jpg
 - License: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
-- Downloaded: 2026-11-29
+- Downloaded: 2026-11-30
 - Use: `journal/can-yoga-improve-sleep-quality.html`
 
 ## `assets/journal/can-a-short-yoga-break-fit-into-a-desk-based-workday.png`
