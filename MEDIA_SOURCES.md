@@ -40,3 +40,10 @@ Keep this log with downloaded media so licenses and attribution can be checked l
 - License: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
 - Downloaded: 2026-11-29
 - Use: `journal/can-yoga-improve-sleep-quality.html`
+
+## `assets/journal/can-a-short-yoga-break-fit-into-a-desk-based-workday.png`
+
+- Source: https://commons.wikimedia.org/wiki/File:Yoga_pose_image.png
+- License: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+- Downloaded: 2026-11-30
+- Use: `journal/can-a-short-yoga-break-fit-into-a-desk-based-workday.html`
