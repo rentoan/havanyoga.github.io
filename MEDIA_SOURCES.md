@@ -54,3 +54,10 @@ Keep this log with downloaded media so licenses and attribution can be checked l
 - License: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
 - Downloaded: 2026-11-30
 - Use: `journal/can-gentle-yoga-improve-mood-and-feelings-of-well-being.html`
+
+## `assets/journal/does-practicing-beginner-yoga-affect-levels-of-pain-in-daily-life.jpg`
+
+- Source: https://commons.wikimedia.org/wiki/File:Community_Yoga_%2847942354753%29.jpg
+- License: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+- Downloaded: 2026-12-01
+- Use: `journal/does-practicing-beginner-yoga-affect-levels-of-pain-in-daily-life.html`
