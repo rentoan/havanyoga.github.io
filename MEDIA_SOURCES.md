@@ -68,3 +68,10 @@ Keep this log with downloaded media so licenses and attribution can be checked l
 - License: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
 - Downloaded: 2026-12-02
 - Use: `journal/can-short-sessions-of-gentle-yoga-during-work-breaks-affect-concentration-or.html`
+
+## `assets/journal/do-you-need-to-be-flexible-to-start-yoga.png`
+
+- Source: https://commons.wikimedia.org/wiki/File:Ardha_Matsyendrasana_-_Yoga_Pose.png
+- License: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+- Downloaded: 2026-12-02
+- Use: `journal/do-you-need-to-be-flexible-to-start-yoga.html`
