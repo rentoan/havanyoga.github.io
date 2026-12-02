@@ -61,3 +61,10 @@ Keep this log with downloaded media so licenses and attribution can be checked l
 - License: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
 - Downloaded: 2026-12-01
 - Use: `journal/does-practicing-beginner-yoga-affect-levels-of-pain-in-daily-life.html`
+
+## `assets/journal/can-short-sessions-of-gentle-yoga-during-work-breaks-affect-concentration-or.jpg`
+
+- Source: https://commons.wikimedia.org/wiki/File:International_Yoga_Day_-_my_wife_and_I_posed_before_a_camera.jpg
+- License: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+- Downloaded: 2026-12-02
+- Use: `journal/can-short-sessions-of-gentle-yoga-during-work-breaks-affect-concentration-or.html`
