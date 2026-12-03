@@ -75,3 +75,12 @@ Keep this log with downloaded media so licenses and attribution can be checked l
 - License: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
 - Downloaded: 2026-12-02
 - Use: `journal/do-you-need-to-be-flexible-to-start-yoga.html`
+
+## `assets/journal/is-hot-yoga-a-good-choice-for-beginners.jpg`
+
+- Source: https://commons.wikimedia.org/wiki/File:Beautiful_senior_woman_with_curly_hair_doing_yoga_at_home.jpg
+- Creator: Shixart1985
+- License: CC BY 2.0, https://creativecommons.org/licenses/by/2.0/
+- Change: resized for the web
+- Downloaded: 2026-12-03
+- Use: `journal/is-hot-yoga-a-good-choice-for-beginners.html`
